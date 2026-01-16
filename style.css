@@ -1,0 +1,46 @@
+body{
+    margin: 0;
+    background-color: black;
+}
+.header {
+    background-color: beigerey;
+    padding: 20px ;
+    height: auto;
+    
+}
+
+.header img {
+    width: 100%;
+    height: auto;
+    padding: 10px 0 10px 0;
+}   
+
+.header-nav a {
+    margin: 20px 0;
+}
+
+.header-nav a {
+       padding: 0 20px;
+       color:ivory
+    }
+
+.header-title {
+    margin-top: 0;
+   color: white;
+}
+.main {
+    background-color:beige;
+    padding: 20px 40px 20px 40px;
+    font-family: raleway, sans-serif;
+}
+.article {
+    background-color: beige;
+    padding: 20px 40px 20px 40px;
+    font-family: raleway, sans-serif;
+}
+.footer {
+    background-color: black;
+    color: beige;
+    padding: 10px 20px;
+
+}
